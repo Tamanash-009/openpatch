@@ -242,4 +242,4 @@ spending, and no repository outside this ZIP was touched.
 
 ## Deployment
 
-The application is a static export. On Vercel, use the Next.js preset, Node.js 24, `npm ci`, `npm run build`, and output directory `out`. No environment variables, database, API key, or server functions are required. Deploy to a dedicated HTTPS origin. Update clients by reopening after their current review has been exported; diff text is intentionally not persisted.
+The application is a static export. On Vercel, use the Other preset (static export), Node.js 24, `npm ci`, `npm run build`, and output directory `out`. No environment variables, database, API key, or server functions are required. Deploy to a dedicated HTTPS origin. Update clients by reopening after their current review has been exported; diff text is intentionally not persisted.
