@@ -1,0 +1,31 @@
+{
+  "name": "openpatch",
+  "version": "1.0.1",
+  "private": true,
+  "description": "OpenPatch - local-first Git unified diff review workbench",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build --webpack && node scripts/build-shell.mjs",
+    "start": "node scripts/serve.mjs out",
+    "test": "vitest run",
+    "test:e2e": "node tests/e2e/run-e2e.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.18.1",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.1",
+    "axe-core": "^4.10.2",
+    "puppeteer-core": "26.3.0",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}

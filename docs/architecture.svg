@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">OpenPatch local-only review pipeline</title>
+  <desc id="desc">A diff enters a browser tab, is parsed, examined for review prompts, organized into a checklist, and exported as local Markdown. A service worker caches only static app shell assets, never diff data.</desc>
+  <rect width="1200" height="500" rx="24" fill="#101318"/>
+  <g font-family="Arial,sans-serif">
+    <text x="42" y="53" fill="#e3e9e8" font-size="28" font-weight="700">OpenPatch / local-only review pipeline</text>
+    <text x="42" y="82" fill="#91a0a8" font-size="15">Input is data. The application never runs or applies it.</text>
+    <rect x="35" y="109" width="1130" height="270" rx="16" fill="#151a21" stroke="#313944" stroke-width="1.5"/>
+    <text x="54" y="143" fill="#b4f576" font-size="13" letter-spacing="2" font-weight="700">BROWSER TAB · IN-MEMORY WORKSPACE</text>
+    <g stroke="#54626c" stroke-width="1.5">
+      <rect x="54" y="177" width="190" height="148" rx="11" fill="#1b222b"/>
+      <rect x="280" y="177" width="190" height="148" rx="11" fill="#1b222b"/>
+      <rect x="506" y="177" width="190" height="148" rx="11" fill="#1b222b"/>
+      <rect x="732" y="177" width="190" height="148" rx="11" fill="#1b222b"/>
+      <rect x="958" y="177" width="188" height="148" rx="11" fill="#233126" stroke="#7ea35b"/>
+      <path d="M244 251h35m-7-6 7 6-7 6 M470 251h35m-7-6 7 6-7 6 M696 251h35m-7-6 7 6-7 6 M922 251h35m-7-6 7 6-7 6" fill="none" stroke="#b4f576" stroke-width="2"/>
+    </g>
+    <g font-size="15" fill="#d2e0e4">
+      <text x="69" y="205" fill="#b4f576" font-size="11" font-weight="700">01 / INPUT</text><text x="69" y="235" font-size="21" font-weight="700">Local diff</text><text x="69" y="259">Paste or file picker</text><text x="69" y="280">Up to 8 MB</text><text x="69" y="301" fill="#91a0a8">No upload</text>
+      <text x="295" y="205" fill="#b4f576" font-size="11" font-weight="700">02 / PARSE</text><text x="295" y="235" font-size="21" font-weight="700">Files &amp; hunks</text><text x="295" y="259">Line counts, warnings</text><text x="295" y="280">Bounded rendering</text><text x="295" y="301" fill="#91a0a8">No execution</text>
+      <text x="521" y="205" fill="#b4f576" font-size="11" font-weight="700">03 / PROMPTS</text><text x="521" y="235" font-size="21" font-weight="700">Known shapes</text><text x="521" y="259">Pattern / heuristic</text><text x="521" y="280">Masked snippets</text><text x="521" y="301" fill="#91a0a8">Not secret detection</text>
+      <text x="747" y="205" fill="#b4f576" font-size="11" font-weight="700">04 / REVIEW</text><text x="747" y="235" font-size="21" font-weight="700">Human check</text><text x="747" y="259">Derived checklist</text><text x="747" y="280">Own decisions</text><text x="747" y="301" fill="#91a0a8">Not a verdict</text>
+      <text x="973" y="205" fill="#b4f576" font-size="11" font-weight="700">05 / EXPORT</text><text x="973" y="235" font-size="21" font-weight="700">Markdown</text><text x="973" y="259">Safe text encoding</text><text x="973" y="280">Review, then share</text><text x="973" y="301" fill="#91a0a8">Copy or download</text>
+    </g>
+    <path d="M600 379v26" stroke="#62736b" stroke-dasharray="4 6" stroke-width="2"/>
+    <rect x="35" y="407" width="1130" height="59" rx="12" fill="#171d23" stroke="#303943" stroke-width="1.5"/>
+    <text x="57" y="433" font-size="15" fill="#b4f576" font-weight="700">OFFLINE SHELL</text>
+    <text x="205" y="433" font-size="15" fill="#e3e9e8">Versioned same-origin assets only · no diff, note, reviewer or checklist data stored</text>
+    <text x="57" y="453" font-size="12" fill="#91a0a8">Local preference: theme only. Close or reload a tab to discard workspace after export.</text>
+  </g>
+</svg>

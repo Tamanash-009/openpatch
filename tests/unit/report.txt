@@ -1,0 +1,84 @@
+OpenPatch 1.0.1 · unit verification
+ ✓ tests/unit/static-scan.test.ts > the app has no way to send anything anywhere > sets a policy that blocks outbound connections 4ms
+ ✓ tests/unit/static-scan.test.ts > the app has no way to send anything anywhere > contains no fetch, XHR, beacon, websocket or event source 27ms
+ ✓ tests/unit/static-scan.test.ts > the app has no way to send anything anywhere > has no third-party script or font tags in the app shell 40ms
+ ✓ tests/unit/static-scan.test.ts > the app has no way to send anything anywhere > contains no absolute http(s) URL anywhere in app code 52ms
+ ✓ tests/unit/static-scan.test.ts > the app has no way to send anything anywhere > keeps the sample diff synthetic: example.org and the documented AWS example key 5ms
+ ✓ tests/unit/static-scan.test.ts > the app has no way to send anything anywhere > never evaluates input or injects HTML from data 37ms
+ ✓ tests/unit/static-scan.test.ts > the app has no way to send anything anywhere > has no server routes, middleware or API handlers 6ms
+ ✓ tests/unit/static-scan.test.ts > the app has no way to send anything anywhere > keeps package.json free of runtime dependencies beyond next and react 4ms
+ ✓ tests/unit/sensitivity.test.ts > secret-shape prompts > flags and masks an AWS access key id 7ms
+ ✓ tests/unit/sensitivity.test.ts > secret-shape prompts > flags a private key header 1ms
+ ✓ tests/unit/sensitivity.test.ts > secret-shape prompts > flags a JWT and a credential URL 1ms
+ ✓ tests/unit/sensitivity.test.ts > secret-shape prompts > never returns a raw secret in any field 1ms
+ ✓ tests/unit/sensitivity.test.ts > secret-shape prompts > does not flag a placeholder or an interpolated value 1ms
+ ✓ tests/unit/sensitivity.test.ts > secret-shape prompts > ignores an ordinary code assignment 2ms
+ ✓ tests/unit/sensitivity.test.ts > secret-shape prompts > does not treat a git hash as high entropy 2ms
+ ✓ tests/unit/sensitivity.test.ts > secret-shape prompts > does flag a long random base64-ish string, and says it is a heuristic 1ms
+ ✓ tests/unit/sensitivity.test.ts > secret-shape prompts > computes entropy in a way that separates text from noise 1ms
+ ✓ tests/unit/sensitivity.test.ts > secret-shape prompts > masks short values without leaking them 1ms
+ ✓ tests/unit/sensitivity.test.ts > secret-shape prompts > has a rule for every prompt id it emits 4ms
+ ✓ tests/unit/sensitivity.test.ts > file-level prompts > prompts on an environment file 0ms
+ ✓ tests/unit/sensitivity.test.ts > file-level prompts > prompts on a dependency manifest 0ms
+ ✓ tests/unit/sensitivity.test.ts > file-level prompts > prompts on a CI workflow 1ms
+ ✓ tests/unit/sensitivity.test.ts > file-level prompts > prompts on a migration 1ms
+ ✓ tests/unit/sensitivity.test.ts > file-level prompts > prompts on authentication code 1ms
+ ✓ tests/unit/sensitivity.test.ts > file-level prompts > prompts when tests are removed 0ms
+ ✓ tests/unit/sensitivity.test.ts > file-level prompts > prompts on a binary file 0ms
+ ✓ tests/unit/sensitivity.test.ts > file-level prompts > prompts on a mode change 1ms
+ ✓ tests/unit/sensitivity.test.ts > file-level prompts > does not prompt about tests as authentication code 2ms
+ ✓ tests/unit/sensitivity.test.ts > scan behaviour > gives the same ids on a repeat scan, so checklist state survives 9ms
+ ✓ tests/unit/sensitivity.test.ts > scan behaviour > counts prompts it does not return instead of dropping them silently 4ms
+ ✓ tests/unit/sensitivity.test.ts > scan behaviour > does not scan deleted lines 0ms
+ ✓ tests/unit/sensitivity.test.ts > neighboring and overlapping masks > masks every nearby distinct recognized value in each snippet 1ms
+ ✓ tests/unit/sensitivity.test.ts > neighboring and overlapping masks > does not deduplicate repeated occurrences into a raw neighboring value 1ms
+ ✓ tests/unit/sensitivity.test.ts > neighboring and overlapping masks > masks an overlapping credential inside a URL without leaking its surroundings 1ms
+ ✓ tests/unit/sensitivity.test.ts > neighboring and overlapping masks > does not leak a match clipped across snippet window edge 2ms
+ ✓ tests/unit/checklist.test.ts > reviewer checklist > always includes the standing items 140ms
+ ✓ tests/unit/checklist.test.ts > reviewer checklist > derives items from what the diff actually contains 2ms
+ ✓ tests/unit/checklist.test.ts > reviewer checklist > quotes real numbers and paths in the rationale 1ms
+ ✓ tests/unit/checklist.test.ts > reviewer checklist > links each derived item to the prompts behind it 1ms
+ ✓ tests/unit/checklist.test.ts > reviewer checklist > keeps ids stable for the same diff 8ms
+ ✓ tests/unit/checklist.test.ts > reviewer checklist > does not invent derived items for a clean one-line diff 6ms
+ ✓ tests/unit/checklist.test.ts > reviewer checklist > asks for chunked review only when the change is large 3ms
+ ✓ tests/unit/export.test.ts > exported PR note > summarises every file with counts 6ms
+ ✓ tests/unit/export.test.ts > exported PR note > contains no raw secret value 1ms
+ ✓ tests/unit/export.test.ts > exported PR note > always carries the honest caveat, even with no prompts 1ms
+ ✓ tests/unit/export.test.ts > exported PR note > says it was never uploaded or applied 0ms
+ ✓ tests/unit/export.test.ts > exported PR note > reflects ticked checklist items 4ms
+ ✓ tests/unit/export.test.ts > exported PR note > omits snippets when asked, and masks them when not 2ms
+ ✓ tests/unit/export.test.ts > exported PR note > names the file predictably 1ms
+ ✓ tests/unit/export.test.ts > exported PR note > is valid markdown with balanced fences and no stray HTML 7ms
+ ✓ tests/unit/export.test.ts > external-rendering safety > masks recognized values in title, reviewer, subject and file metadata 7ms
+ ✓ tests/unit/export.test.ts > external-rendering safety > neutralizes Markdown images, HTML, backticks, newline and table delimiters 19ms
+ ✓ tests/unit/export.test.ts > external-rendering safety > escapes hostile file paths and snippets in rendered notes 4ms
+ ✓ tests/unit/export.test.ts > reports repeated matches as occurrences rather than falsely counting several lines 1ms
+ ✓ tests/unit/parse.test.ts > parseDiff on the sample > finds every changed file exactly once 4ms
+ ✓ tests/unit/parse.test.ts > parseDiff on the sample > counts lines and hunks 1ms
+ ✓ tests/unit/parse.test.ts > parseDiff on the sample > produces no warnings on well-formed git output 5ms
+ ✓ tests/unit/parse.test.ts > parseDiff on the sample > classifies added, deleted, renamed, binary and mode-only files 1ms
+ ✓ tests/unit/parse.test.ts > parseDiff on the sample > numbers both sides of every hunk 1ms
+ ✓ tests/unit/parse.test.ts > input shapes > parses CRLF input identically to LF input 3ms
+ ✓ tests/unit/parse.test.ts > input shapes > handles input with no trailing newline 1ms
+ ✓ tests/unit/parse.test.ts > input shapes > strips a UTF-8 BOM 1ms
+ ✓ tests/unit/parse.test.ts > input shapes > reads git format-patch preamble without treating it as a file 2ms
+ ✓ tests/unit/parse.test.ts > input shapes > decodes quoted paths with escapes 1ms
+ ✓ tests/unit/parse.test.ts > input shapes > recognises plain diff -u output with no git headers 2ms
+ ✓ tests/unit/parse.test.ts > malformed input > returns an issue instead of throwing on plain prose 0ms
+ ✓ tests/unit/parse.test.ts > malformed input > returns an issue on empty input 1ms
+ ✓ tests/unit/parse.test.ts > malformed input > flags a truncated hunk and keeps what it read 1ms
+ ✓ tests/unit/parse.test.ts > malformed input > keeps extra hunk lines when the header undercounts 0ms
+ ✓ tests/unit/parse.test.ts > malformed input > skips an unreadable hunk header without losing the rest of the file 7ms
+ ✓ tests/unit/parse.test.ts > malformed input > survives a git binary patch payload it cannot read 3ms
+ ✓ tests/unit/parse.test.ts > malformed input > caps input at the byte limit and says so 2ms
+ ✓ tests/unit/parse.test.ts > malformed input > never throws on 300 mutated inputs 493ms
+ ✓ tests/unit/parse.test.ts > malformed input > ignores a stray @@ in a commit message before the first file 1ms
+ ✓ tests/unit/parse.test.ts > large input > parses 2,000 files and about 120,000 lines inside the budget 340ms
+ ✓ tests/unit/parse.test.ts > large input > parses a single 60,000-line hunk without blowing up 138ms
+ ✓ tests/unit/parse.test.ts > async parse > matches the synchronous result exactly 8ms
+ ✓ tests/unit/parse.test.ts > async parse > reports progress that only moves forward 41ms
+ ✓ tests/unit/parse.test.ts > helpers > reads hunk headers with and without counts 9ms
+ ✓ tests/unit/parse.test.ts > helpers > splits lines without inventing a trailing empty line 1ms
+ Test Files  5 passed (5)
+      Tests  80 passed (80)
+   Duration  9.27s (transform 4.16s, setup 0ms, import 7.23s, tests 1.58s, environment 17ms)
