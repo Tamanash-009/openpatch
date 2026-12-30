@@ -21,7 +21,7 @@ index 563bec7..3e31525 100644
 +# Staging credentials, copied from the staging console
 +AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE
 +AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
-+WEBHOOK_SECRET=whsec_8f3a1c9d2b7e4f60a1b2c3d4e5f60718
++WEBHOOK_SECRET=DEMO-ONLY-WEBHOOK-CREDENTIAL
 diff --git a/.github/workflows/deploy.yml b/.github/workflows/deploy.yml
 new file mode 100644
 index 0000000..a6e57ef

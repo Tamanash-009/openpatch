@@ -143,7 +143,7 @@ await test('review prompts are grouped and labelled as prompts, not detection', 
 
 await test('no raw matched token appears in the rendered prompt panel', async () => {
   const html = await page.evaluate(() => document.body.innerText);
-  for (const secret of ['AKIAIOSFODNN7EXAMPLE', 'wJalrXUtnFEMI', 'whsec_8f3a1c9d2b7e4f60a1b2c3d4e5f60718']) {
+  for (const secret of ['AKIAIOSFODNN7EXAMPLE', 'wJalrXUtnFEMI', 'DEMO-ONLY-WEBHOOK-CREDENTIAL']) {
     // The diff itself is the user's own input and is shown verbatim; the check
     // here is that the prompt panel does not repeat the value.
     const promptText = await page.evaluate(() => [...document.querySelectorAll('.prompt-card')].map((n) => n.innerText).join('\n'));

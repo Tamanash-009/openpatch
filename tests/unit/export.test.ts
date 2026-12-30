@@ -30,7 +30,7 @@ describe('exported PR note', () => {
   it('contains no raw secret value', () => {
     expect(note).not.toContain('AKIAIOSFODNN7EXAMPLE');
     expect(note).not.toContain('wJalrXUtnFEMI');
-    expect(note).not.toContain('whsec_8f3a1c9d2b7e4f60a1b2c3d4e5f60718');
+    expect(note).not.toContain('DEMO-ONLY-WEBHOOK-CREDENTIAL');
     expect(note).not.toContain('eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdGFnaW5n');
   });
 
